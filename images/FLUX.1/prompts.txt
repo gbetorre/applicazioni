@@ -1,0 +1,10 @@
+MODEL: FLUX.1 [schnell]
+
+RESULT: archive-img.png, cold2.jpg
+PROMPT: beautiful white blonde woman, age of 30, looking like Rachel McAdams, very distinguished and understated, professional, in profile, standing over an azure painted wall with several sheets representing printed Excel folders and calendar timetables appointments pinned to the wall by thumbtacks, subject placed not in the center of the image but in the first third of the frame applying rule of thirds, holding a tablet in her right hand and scrolling something on the tablet with the left hand,  looking at the viewer with a quiet expression, wearing a white blouse and a dark blue skirt, realisitc, photographic, ultra-details, wearing earring pearl, relaxed but working atmosphere,  wall semishade, half-light, volumetric, lighting effects, sharpened background
+
+RESULT: bottom banner (assembled in cold2.jpg)
+PROMPT: a lot of paperclip, post-it, paper print pinned to the cork board by thumbtacks, realistic, photographic, ultra-details, wall semishade, volumetric, lighting effects, sharpened background
+
+RESULT: cold.jpg
+PROMPT: beautiful white blonde woman, age of 30, looking like Rachel McAdams, very happy and smiling, professional, trample at a lot of paperclip, post-it, paper print, sheets representing printed Excel folders and calendar timetables appointments, subject placed not in the center of the image but in the first third of the frame applying rule of thirds, raising high above his head in a gesture of triumph a tablet with the left hand, looking at the viewer and smiling because software on the tablet solved the problems she used to handle with sheets and slips of paper, wearing a white blouse and a short skirt and pumps, realisitc, photographic, ultra-details, wearing earring pearl, relaxed but working atmosphere,  wall semishade, half-light, volumetric, lighting effects, sharpened background
